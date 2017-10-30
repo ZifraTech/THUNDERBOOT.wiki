@@ -10,7 +10,7 @@ With the THUNDERBOOT, we want to keep it stupid simple in order to make it as ea
 
 
 ## Functionality and Specs
-- The main function is that the THUNDERBOOT is mirroring a memory space on the pc to the microSD-card.
+- The main function is that the THUNDERBOOT is mirroring a memory space on the pc to the SD-card-connector-cable
 - Writing Speed 10 Mb/sec
 - Reading Speed 10 Mb/sec
 - Powered by USB, micro-USB.

@@ -2,7 +2,7 @@
 
 THUNDERBOOT is a device that works as an intermediate between your embedded system in development and the code on your laptop. With this you do not need a microSD-card and move it back and forth. Instead, you can simply plug one end of the ThunderBoot to your laptop and the other end to your device. Then you can Boot directly from the laptop with a single click, no more running back and forth.
 
-
+![](https://github.com/ZifraTech/THUNDERBOOT/blob/master/images/THUNDERBOOT.jpg)
 ## Who needs THUNDERBOOT?
 THUNDERBOOT is useful for embedded systems engineers who usually boot from microSD (also compatible with adapters to other formats) and want to save time in the booting process.
 Development philosophy

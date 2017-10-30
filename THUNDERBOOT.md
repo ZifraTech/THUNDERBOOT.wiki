@@ -5,7 +5,7 @@ THUNDERBOOT is a device that works as an intermediate between your embedded syst
 ![](https://github.com/ZifraTech/THUNDERBOOT/blob/master/images/THUNDERBOOT.jpg)
 ## Who needs THUNDERBOOT?
 THUNDERBOOT is useful for embedded systems engineers who usually boot from microSD (also compatible with adapters to other formats) and want to save time in the booting process.
-Development philosophy
+## Development philosophy
 With the THUNDERBOOT, we want to keep it stupid simple in order to make it as easy as possible for any developer to modify and write his or her own scripts around it. The Zifra team is also working on some planned features which you can read more about below. Feel free to add suggestions to the wishlist or contribute to the features.
 
 
